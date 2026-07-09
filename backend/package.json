@@ -1,0 +1,35 @@
+{
+  "name": "global-americas-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "db:check": "tsx scripts/checkDatabase.ts",
+    "db:init": "tsx scripts/applySchema.ts",
+    "db:seed": "tsx scripts/seedBootstrap.ts",
+    "migrate:firebase": "tsx scripts/migrateFirestore.ts",
+    "migrate:storage": "tsx scripts/migrateStorage.ts"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.4.0",
+    "multer": "^1.4.5-lts.2",
+    "pg": "^8.13.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.13.8",
+    "@types/pg": "^8.18.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

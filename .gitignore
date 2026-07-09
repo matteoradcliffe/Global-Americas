@@ -1,0 +1,12 @@
+.idea
+environment.ts
+.env
+.env.*
+backend/.env
+frontend/.env
+node_modules/
+tools/
+*.log
+*.err.log
+/package.json
+/package-lock.json

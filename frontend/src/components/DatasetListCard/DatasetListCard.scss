@@ -1,0 +1,87 @@
+.dataset-list-card {
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.dataset-list-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px rgba(35, 43, 41, 0.16);
+}
+
+.dataset-list-card__media-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(135deg, #efe4d4, #f7f2e9);
+}
+
+.dataset-list-card__media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dataset-list-card__chip {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: rgba(255, 253, 248, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.dataset-list-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 18px;
+  padding: 22px !important;
+}
+
+.dataset-list-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.dataset-list-card__title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.dataset-list-card__inline-chip {
+  align-self: flex-start;
+  background: rgba(23, 76, 60, 0.08);
+  color: var(--text-strong);
+}
+
+.dataset-list-card__description {
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.dataset-list-card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+@media (max-width: 720px) {
+  .dataset-list-card__content {
+    padding: 18px !important;
+  }
+
+  .dataset-list-card__footer {
+    align-items: stretch;
+  }
+}

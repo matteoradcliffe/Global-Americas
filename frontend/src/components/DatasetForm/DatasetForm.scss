@@ -1,0 +1,27 @@
+.dataset-form {
+  width: 100%;
+}
+
+.dataset-form__container {
+  color: #1e2a27;
+  padding: 8px 0 0;
+}
+
+.dataset-form__copy {
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.dataset-form__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.dataset-form__file-meta {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(23, 76, 60, 0.05);
+  color: var(--text-muted);
+}

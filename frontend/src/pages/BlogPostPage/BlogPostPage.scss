@@ -1,0 +1,44 @@
+.blog-post-page {
+  min-height: 100vh;
+  padding: 28px 0 56px;
+}
+
+.blog-post-shell {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.blog-post-body {
+  margin-top: 20px;
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255, 253, 248, 0.88);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+}
+
+.blog-post-eyebrow {
+  color: #8e5e1c;
+  letter-spacing: 0.2em;
+}
+
+.blog-post-summary {
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+.blog-post-markdown {
+  margin-top: 20px;
+  white-space: pre-wrap;
+  line-height: 1.75;
+}
+
+@media (max-width: 720px) {
+  .blog-post-shell {
+    width: min(100%, calc(100% - 20px));
+  }
+
+  .blog-post-body {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,54 @@
+.dataset-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.dataset-card-header__panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 28px;
+  background: rgba(255, 253, 248, 0.82);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+}
+
+.dataset-card-header__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.dataset-card-header__copy {
+  color: var(--text-muted);
+  max-width: 62ch;
+}
+
+.dataset-card-header__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(320px, 100%);
+}
+
+.dataset-card-header__select {
+  min-width: 240px;
+}
+
+.dataset-card-header__stat {
+  background: rgba(200, 139, 53, 0.14);
+  color: #8e5e1c;
+}
+
+@media (max-width: 900px) {
+  .dataset-card-header__panel {
+    flex-direction: column;
+  }
+
+  .dataset-card-header__controls {
+    width: 100%;
+  }
+}
